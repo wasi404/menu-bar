@@ -1,0 +1,110 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  outline: 0;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+
+.navbar{
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.nav-link {
+  color: rgb(251, 234, 0);
+  font-size: 20px;
+  font-weight: 700;
+  padding: 0px 13px !important;
+  text-align: center;
+  transition: 0.4s;
+}
+.nav-link:hover{
+  color: rgb(35, 134, 221);
+}
+
+#bannerPart {
+  padding: 580px;
+  background: url(../images/messi\ banner.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+#aboutPart{
+  padding: 100px 0;
+  display: flex;
+  background-color: rgb(137, 207, 242);
+}
+
+
+
+
+#servicePart{
+  padding-top:150px;
+  padding-bottom: 50px;
+  background-color: rgb(137, 207, 242);
+}
+#skillPart{
+  background-color: rgb(137, 207, 242);
+}
+
+
+#alarts{
+  padding: 180px 0;
+  background-color: rgb(137, 207, 242);
+}
+
+#portfolioPart{
+  padding-top:150px;
+  padding-bottom: 50px;
+  background-color: rgb(137, 207, 242);
+}
+
+#contactPart{
+   padding-top:150px;
+  padding-bottom: 50px;
+  background-color: rgb(137, 207, 242);
+}
+.historye{
+  padding: 20px 700px;
+  
+}
+
+
+.footerPart {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.footerrrr{
+  background-color: rgb(143, 213, 225);
+  padding: 50px 0;
+  text-align: center;
+  line-height: 50px;
+  background-size: cover;
+}
